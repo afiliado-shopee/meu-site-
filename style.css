@@ -105,3 +105,28 @@ footer {
   from { opacity: 0; }
   to { opacity: 1; }
 }
+/* CONFIGURAÇÃO PARA PC E CELULAR */
+body {
+  font-size: 16px;
+}
+
+/* AJUSTES PARA CELULAR */
+@media (max-width: 768px) {
+  body {
+    font-size: 18px;
+  }
+
+  h1, h2, h3 {
+    font-size: 110%;
+  }
+
+  .container, .conteudo, .principal {
+    width: 100%;
+    padding: 15px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
